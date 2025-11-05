@@ -1,0 +1,14 @@
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\bin\Debug\net8.0\OrdersRepository.deps.json
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\bin\Debug\net8.0\OrdersRepository.runtimeconfig.json
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\bin\Debug\net8.0\OrdersRepository.dll
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\bin\Debug\net8.0\OrdersRepository.pdb
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\OrdersRepository.csproj.AssemblyReference.cache
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\OrdersRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\OrdersRepository.AssemblyInfoInputs.cache
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\OrdersRepository.AssemblyInfo.cs
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\OrdersRepository.csproj.CoreCompileInputs.cache
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\OrdersRepository.dll
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\refint\OrdersRepository.dll
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\OrdersRepository.pdb
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\OrdersRepository.genruntimeconfig.cache
+C:\.NETPOCS\MyWebApiSample\OrdersRepository\obj\Debug\net8.0\ref\OrdersRepository.dll
